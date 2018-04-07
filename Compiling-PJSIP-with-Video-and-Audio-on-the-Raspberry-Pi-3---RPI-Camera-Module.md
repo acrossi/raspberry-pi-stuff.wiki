@@ -74,9 +74,9 @@ $ vi pjlib/include/pj/config_site.h
 ```
 with the following contents:
 ```
-PJMEDIA_AUDIO_DEV_HAS_ALSA      1
-PJMEDIA_AUDIO_DEV_HAS_PORTAUDIO 0
-PJMEDIA_HAS_VIDEO       1
+#define PJMEDIA_AUDIO_DEV_HAS_ALSA      1
+#define PJMEDIA_AUDIO_DEV_HAS_PORTAUDIO 0
+#define PJMEDIA_HAS_VIDEO       1
 ```
 Create a file called 'user.mak' in the root of the pjsip source directory:
 ```
