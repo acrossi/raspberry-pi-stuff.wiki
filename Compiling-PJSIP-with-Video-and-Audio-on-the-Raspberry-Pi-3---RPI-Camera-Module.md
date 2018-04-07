@@ -70,7 +70,7 @@ $ cd pjproject-2.7.2/
 ```
 Create a new file called `pjlib/include/pj/config_site.h`
 ```
-$ vi vi pjlib/include/pj/config_site.h
+$ vi pjlib/include/pj/config_site.h
 ```
 with the following contents:
 ```
